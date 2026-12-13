@@ -8,7 +8,7 @@ class Solution {
             st.push(q.poll());
         }
         
-    //  uske baad vapas add kar do 
+    //  uske baad queue me vapas insert kar do 
         while(!st.isEmpty()){
             q.offer(st.pop());
         }
