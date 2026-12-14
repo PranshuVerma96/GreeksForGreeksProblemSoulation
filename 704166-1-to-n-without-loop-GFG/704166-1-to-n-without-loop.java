@@ -1,16 +1,9 @@
 class Solution {
-	public void printTillN(int n) {
-		
-		if (n == 0) {
-			return;
-		}
-		
-		printTillN(n - 1);
-		
-		System.out.print(n + " ");
-	}
+    public void printTillN(int n) {
+        // code here
+        
+    }
 }
-
 
 // Synced seamlessly with LeetHub Pro
 // Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
