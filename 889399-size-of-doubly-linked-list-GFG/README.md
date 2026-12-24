@@ -1,0 +1,3 @@
+# [Size of Doubly Linked List](https://www.geeksforgeeks.org/problems/size-of-doubly-linked-list--114556/1?source=explore)
+## Easy
+Given the head of a doubly linked list, calculate the total number of nodes present in the list.Examples:Input: head = 1 &lt;-&gt; 2 &lt;-&gt; 3 &lt;-&gt; 4Output: 4Explanation: The size of the liked list is 4 which is the number of nodes in itInput: head = 1 &lt;-&gt; 2output: 2Explanation: The size of the liked list is 2 which is the number of nodes in it. 
