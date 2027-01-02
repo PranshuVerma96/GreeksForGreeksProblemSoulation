@@ -26,8 +26,11 @@ class Solution {
             return 0;
         }
         
+        // first check the left sub tree and right sub tree
         int leftSubTreeAns = diameter(root.left);
         int RightSubTreeAns = diameter(root.right);
+        
+        // this is combine root node also
         
         int combineAns = (height(root.left) - 1 ) + 2 +  (height(root.right)-1);
         
